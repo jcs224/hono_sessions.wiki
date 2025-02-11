@@ -1,2 +1,3 @@
 - [https://github.com/FaureAlexis/hono-sessions-redis](https://github.com/FaureAlexis/hono-sessions-redis) (ioredis)
 - [https://github.com/crossunit/connect-redis-hono](https://github.com/crossunit/connect-redis-hono) (node-redis)
+- [https://github.com/exoup/hono-sessions-neo4j] (Neo4j)
